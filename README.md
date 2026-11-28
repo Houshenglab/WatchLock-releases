@@ -2,7 +2,9 @@
 
 一个住在菜单栏里的 Mac 小工具：一键锁屏熄屏，回来抬手用 Apple Watch 解锁；顺手管好截图、文件、剪贴板和拥挤的菜单栏。
 
-**[⬇ 下载最新版](../../releases/latest)** · 需要 macOS 13 或更新版本 · 免费试用 3 天
+**[下载 Mac DMG](https://github.com/Houshenglab/WatchLock-releases/releases/download/v2.4.2/Watch-Lock-2.4.2.dmg) · [公开版源码](https://github.com/Houshenglab/WatchLock-releases/releases/download/v2.4.2/WatchLock-source.zip) · [全部版本](../../releases/latest)**
+
+**Houshenglab · 免费开源** · 需要 macOS 13 或更新版本。新版无需试用、购买或激活。
 
 ---
 
@@ -39,24 +41,18 @@
 
 1. 在 [Releases](../../releases/latest) 下载 `Watch-Lock-版本号.dmg`。
 2. 打开后把 **Watch Lock** 拖进“应用程序”。
-3. 第一次打开时如果提示“无法验证开发者”或“已损坏”：打开“系统设置 → 隐私与安全性”，在页面下方点“仍要打开”。也可以在终端运行：
-   ```
-   xattr -dr com.apple.quarantine "/Applications/Watch Lock.app"
-   ```
+3. 当前发行包尚未 Apple 公证，首次打开时 macOS 可能提示验证开发者。
 4. 点菜单栏的锁图标开始使用。之后的新版本会在 App 内自动提示更新。
 
-**Windows 版**：在 Releases 下载 `WatchLock-Windows-版本号-Setup.exe`（国内可在 [mibhr.cn](https://mibhr.cn) 下载），双击安装。包含晾衣绳和一键锁屏熄屏，与 Mac 版同一个激活码，同样会自动更新。首次运行若出现“Windows 已保护你的电脑”，点“更多信息”→“仍要运行”。
+**Windows 版**：免费版安装包正在发布，下载情况以 Releases 中实际可见附件为准。
 
-## 试用与购买
+## 支持作者
 
-- 首次打开起免费试用 **3 天**，期间所有功能都能用。
-- 试用结束后，锁屏和关闭显示器仍可免费使用；晾衣绳、剪贴板历史、菜单栏图标折叠、屏幕与连接、新建 TXT 需要激活码。
-- 一个激活码可用于 **一台 Mac 和一台 Windows 电脑**，激活后不能转移。激活时联网登记一次，之后每周静默核对一次，断网也不影响使用。
-- 购买激活码：[在面包多购买](https://mbd.pub/o/works/1131566)，付款后把订单号发到 hswang2001@foxmail.com 领取激活码。
+由 **Houshenglab** 开发。喜欢这个工具，欢迎点个 Star；如果它帮你节省时间，也欢迎自愿请作者喝杯咖啡。打赏完全自愿，不影响功能。
 
 ## 隐私
 
-Watch Lock 不收集数据，不上传任何内容。剪贴板历史和晾衣绳的记录只保存在你自己的 Mac 上。联网只有两处：每天检查一次是否有新版本；激活码登记设备时发送激活码和一串匿名的设备编号（硬件 ID 的哈希值，无法反推出你的电脑信息）。
+Watch Lock 不收集数据，不上传任何内容。剪贴板历史和晾衣绳的记录只保存在你自己的 Mac 上。新版无需联网登记激活码；更新检查需要联网。
 
 ---
 
