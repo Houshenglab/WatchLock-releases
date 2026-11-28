@@ -8,6 +8,18 @@
 
 ---
 
+## 实际界面
+
+以下为 Watch Lock 原有的真实产品展示图片（演示环境，已脱敏）。
+
+| 晾衣绳 | 拖入文件夹 |
+| --- | --- |
+| ![晾衣绳截图](rope.jpg) | ![拖入文件夹](folder.jpg) |
+
+| 菜单栏与剪贴板 | 屏幕与线缆 |
+| --- | --- |
+| ![菜单栏与剪贴板](menu.jpg) | ![屏幕与线缆](display.jpg) |
+
 ## 功能
 
 ### 🔒 一键锁屏，Apple Watch 解锁
@@ -66,3 +78,5 @@ Watch Lock 不收集数据，不上传任何内容。剪贴板历史和晾衣绳
 各项许可证随 App 一起分发。
 
 [微信扫码赞赏 · 请 Houshenglab 喝杯咖啡](https://github.com/Houshenglab/Synapse-releases/releases/download/v1.1.138-build146/Houshenglab-WeChat-tip.png)
+
+<a href="https://github.com/Houshenglab/Synapse-releases/releases/download/v1.1.138-build146/Houshenglab-WeChat-tip.png"><img src="https://raw.githubusercontent.com/Houshenglab/Synapse-releases/eb5043daf1ecaadc53d6aec48be4f26d0ded1a02/Houshenglab-WeChat-tip.png" alt="Houshenglab WeChat appreciation code" width="260"></a>
