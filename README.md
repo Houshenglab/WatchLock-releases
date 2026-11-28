@@ -2,7 +2,7 @@
 
 一个住在菜单栏里的 Mac 小工具：一键锁屏熄屏，回来抬手用 Apple Watch 解锁；顺手管好截图、文件、剪贴板和拥挤的菜单栏。
 
-**[下载 Mac DMG](https://github.com/Houshenglab/WatchLock-releases/releases/download/v2.4.2/Watch-Lock-2.4.2.dmg) · [公开版源码](https://github.com/Houshenglab/WatchLock-releases/releases/download/v2.4.2/WatchLock-source.zip) · [全部版本](../../releases/latest)**
+**[下载 Mac DMG](https://github.com/Houshenglab/WatchLock-releases/releases/download/v2.4.2/Watch-Lock-2.4.2.dmg) · [公开版源码](https://github.com/Houshenglab/WatchLock-releases/releases/download/v2.4.2/WatchLock-source.zip) · [全部版本](../../releases/latest) · [产品官网](https://test.mibhr.cn/watchlock/)**
 
 **Houshenglab · 免费开源** · 需要 macOS 13 或更新版本。新版无需试用、购买或激活。
 
@@ -64,3 +64,5 @@ Watch Lock 不收集数据，不上传任何内容。剪贴板历史和晾衣绳
 - 自动更新使用 [Sparkle](https://sparkle-project.org)（MIT 许可）。
 
 各项许可证随 App 一起分发。
+
+[微信扫码赞赏 · 请 Houshenglab 喝杯咖啡](https://github.com/Houshenglab/Synapse-releases/releases/download/v1.1.138-build146/Houshenglab-WeChat-tip.png)
